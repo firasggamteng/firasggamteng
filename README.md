@@ -61,9 +61,7 @@ Halo, saya **Firas**. Saya tertarik pada dunia **Computer Engineering**, mulai d
 
 </div>
 
-<!--
-Opsional: aktifkan bagian ini kalau server github-readme-stats sedang normal.
-Hapus tanda komentar di awal dan akhir untuk menampilkannya.
+
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=firasggamteng&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats" />
@@ -80,7 +78,7 @@ Hapus tanda komentar di awal dan akhir untuk menampilkannya.
 <a href="https://github.com/firasggamteng">
   <img src="https://img.shields.io/badge/GitHub-firasggamteng-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<-- Hapus tanda komentar dan isi sesuai akunmu
+
 <a href="https://www.linkedin.com/in/firas-razin-fauzani">
   <img src="https://img.shields.io/badge/LinkedIn-Firas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
